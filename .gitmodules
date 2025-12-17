@@ -1,0 +1,12 @@
+[submodule "cylonix-manager-ui"]
+	path = cylonix-manager-ui
+	url = git@github.com:cylonix/cylonix-manager-ui.git
+[submodule "cylonix-manager"]
+	path = cylonix-manager
+	url = git@github.com:cylonix/headscale.git
+[submodule "cylonix"]
+	path = cylonix
+	url = git@github.com:cylonix/cylonix.git
+[submodule "cylonix-manager-openapi"]
+	path = cylonix-manager-openapi
+	url = git@github.com:cylonix/cylonix-manager-openapi.git
